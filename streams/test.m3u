@@ -2,6 +2,6 @@
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-chno="503" group-title="News",BBC News
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="SkyNews.uk" tvg-chno="501" group-title="News",Sky News
-https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8
 #EXTINF:-1 tvg-id="THREE.nz" tvg-chno="505" group-title="News",Three
 https://i.mjh.nz/.r/three.m3u8
